@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Social Media Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🚀 AI Social Media Analyzer</h1>
+    <p class="subtitle">Analyze real YouTube comments using AI agents</p>
+
+    <div class="input-box">
+        <input id="url" placeholder="Paste YouTube link here...">
+        <button onclick="analyze()">Analyze</button>
+    </div>
+
+    <div id="loading" class="loading hidden">Analyzing comments...</div>
+
+    <div id="results" class="grid"></div>
+
+    <canvas id="sentimentChart"></canvas>
+
+    <a href="agent_workings.html" class="agent-link">View Agent Workings →</a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
